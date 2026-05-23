@@ -1,0 +1,10 @@
+{
+  "hosting": {
+    "public": "plot_records",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
